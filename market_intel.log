@@ -1,0 +1,173 @@
+2025-10-04 19:32:16,306 - __main__ - INFO - ✓ Tweepy initialized with Bearer Token
+2025-10-04 19:32:16,306 - __main__ - INFO - ============================================================
+2025-10-04 19:32:16,306 - __main__ - INFO - Starting Market Intelligence System (Tweepy)
+2025-10-04 19:32:16,306 - __main__ - INFO - ============================================================
+2025-10-04 19:32:16,307 - __main__ - INFO - Scraping #nifty50 using Tweepy...
+2025-10-04 19:32:16,308 - __main__ - INFO - Scraping #sensex using Tweepy...
+2025-10-04 19:32:16,308 - __main__ - INFO - Scraping #intraday using Tweepy...
+2025-10-04 19:32:16,309 - __main__ - INFO - Scraping #banknifty using Tweepy...
+2025-10-04 19:32:16,878 - __main__ - ERROR - Tweepy error for #sensex: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:32:16,879 - __main__ - ERROR - Rate limit exceeded. Wait 15 minutes or use mock data.
+2025-10-04 19:32:16,879 - __main__ - INFO - Falling back to mock data
+2025-10-04 19:32:16,881 - __main__ - ERROR - Tweepy error for #banknifty: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:32:16,881 - __main__ - INFO - Generating 500 mock tweets for #sensex
+2025-10-04 19:32:16,881 - __main__ - ERROR - Rate limit exceeded. Wait 15 minutes or use mock data.
+2025-10-04 19:32:16,958 - __main__ - ERROR - Tweepy error for #nifty50: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:32:16,959 - __main__ - INFO - Falling back to mock data
+2025-10-04 19:32:16,959 - __main__ - ERROR - Rate limit exceeded. Wait 15 minutes or use mock data.
+2025-10-04 19:32:16,959 - __main__ - INFO - Generating 500 mock tweets for #banknifty
+2025-10-04 19:32:16,960 - __main__ - INFO - Falling back to mock data
+2025-10-04 19:32:16,966 - __main__ - INFO - Generating 500 mock tweets for #nifty50
+2025-10-04 19:32:17,615 - __main__ - INFO - ✓ #intraday: Collected 100 real tweets
+2025-10-04 19:32:19,618 - __main__ - INFO - ✓ Collected: 1600 tweets
+2025-10-04 19:32:19,624 - __main__ - INFO - Deduplication: 1600 -> 1600 tweets
+2025-10-04 19:32:19,832 - __main__ - INFO - Data saved to market_data.parquet
+2025-10-04 19:32:19,969 - __main__ - INFO - CSV saved to market_data.csv
+2025-10-04 19:32:19,970 - __main__ - INFO - ✓ Completed in 3.66s
+2025-10-04 19:52:35,823 - __main__ - INFO - ✓ Tweepy initialized with Bearer Token
+2025-10-04 19:52:35,823 - __main__ - INFO - ============================================================
+2025-10-04 19:52:35,823 - __main__ - INFO - Starting Market Intelligence System (Tweepy)
+2025-10-04 19:52:35,823 - __main__ - INFO - ============================================================
+2025-10-04 19:52:35,826 - __main__ - ERROR - Collection error: 'Client' object has no attribute 'get_rate_limit_status'
+2025-10-04 19:52:35,826 - __main__ - ERROR - Collection error: 'Client' object has no attribute 'get_rate_limit_status'
+2025-10-04 19:52:35,826 - __main__ - ERROR - Collection error: 'Client' object has no attribute 'get_rate_limit_status'
+2025-10-04 19:52:35,826 - __main__ - ERROR - Collection error: 'Client' object has no attribute 'get_rate_limit_status'
+2025-10-04 19:52:35,826 - __main__ - INFO - ✓ Collected: 0 tweets
+2025-10-04 19:52:35,827 - __main__ - ERROR - No tweets collected
+2025-10-04 19:54:05,873 - __main__ - INFO - ✓ Tweepy initialized with Bearer Token
+2025-10-04 19:54:05,873 - __main__ - INFO - ============================================================
+2025-10-04 19:54:05,873 - __main__ - INFO - Starting Market Intelligence System (Tweepy)
+2025-10-04 19:54:05,873 - __main__ - INFO - ============================================================
+2025-10-04 19:54:05,874 - __main__ - INFO - Scraping #nifty50 using Tweepy...
+2025-10-04 19:54:05,875 - __main__ - INFO - Scraping #sensex using Tweepy...
+2025-10-04 19:54:05,876 - __main__ - INFO - Scraping #intraday using Tweepy...
+2025-10-04 19:54:05,885 - __main__ - INFO - Scraping #banknifty using Tweepy...
+2025-10-04 19:54:06,385 - __main__ - ERROR - Tweepy error for #sensex: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:54:06,385 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:54:06,387 - __main__ - ERROR - Tweepy error for #banknifty: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:54:06,389 - __main__ - ERROR - Tweepy error for #intraday: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:54:06,389 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:54:06,389 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:54:06,926 - __main__ - INFO - ✓ #nifty50: Collected 100 real tweets
+2025-10-04 19:54:16,395 - __main__ - INFO - Scraping #sensex using Tweepy...
+2025-10-04 19:54:16,399 - __main__ - INFO - Scraping #banknifty using Tweepy...
+2025-10-04 19:54:16,402 - __main__ - INFO - Scraping #intraday using Tweepy...
+2025-10-04 19:54:16,724 - __main__ - ERROR - Tweepy error for #intraday: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:54:16,724 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:54:16,922 - __main__ - ERROR - Tweepy error for #sensex: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:54:16,922 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:54:16,923 - __main__ - ERROR - Tweepy error for #banknifty: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:54:16,923 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:54:36,744 - __main__ - INFO - Scraping #intraday using Tweepy...
+2025-10-04 19:54:36,942 - __main__ - INFO - Scraping #sensex using Tweepy...
+2025-10-04 19:54:36,944 - __main__ - INFO - Scraping #banknifty using Tweepy...
+2025-10-04 19:54:36,999 - __main__ - ERROR - Tweepy error for #intraday: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:54:36,999 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:54:37,304 - __main__ - ERROR - Tweepy error for #banknifty: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:54:37,304 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:54:37,306 - __main__ - ERROR - Tweepy error for #sensex: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:54:37,306 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:55:17,039 - __main__ - INFO - Scraping #intraday using Tweepy...
+2025-10-04 19:55:17,337 - __main__ - ERROR - Tweepy error for #intraday: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:55:17,338 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:55:17,344 - __main__ - INFO - Scraping #banknifty using Tweepy...
+2025-10-04 19:55:17,347 - __main__ - INFO - Scraping #sensex using Tweepy...
+2025-10-04 19:55:17,648 - __main__ - ERROR - Tweepy error for #banknifty: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:55:17,648 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:55:17,649 - __main__ - ERROR - Tweepy error for #sensex: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:55:17,649 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:56:37,413 - __main__ - INFO - Scraping #intraday using Tweepy...
+2025-10-04 19:56:37,717 - __main__ - ERROR - Tweepy error for #intraday: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:56:37,717 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:56:37,728 - __main__ - INFO - Scraping #banknifty using Tweepy...
+2025-10-04 19:56:37,730 - __main__ - INFO - Scraping #sensex using Tweepy...
+2025-10-04 19:56:38,023 - __main__ - ERROR - Tweepy error for #banknifty: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:56:38,024 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:56:38,025 - __main__ - ERROR - Tweepy error for #sensex: 429 Too Many Requests
+Too Many Requests
+2025-10-04 19:56:38,025 - __main__ - ERROR - Rate limit exceeded. Retrying after backoff.
+2025-10-04 19:59:18,125 - __main__ - INFO - ✓ Collected: 100 tweets
+2025-10-04 19:59:18,126 - __main__ - INFO - Deduplication: 100 -> 100 tweets
+2025-10-04 19:59:18,190 - __main__ - INFO - Data saved to market_data.parquet
+2025-10-04 19:59:18,202 - __main__ - INFO - CSV saved to market_data.csv
+2025-10-04 19:59:18,202 - __main__ - INFO - ✓ Completed in 312.33s
+2025-10-04 20:33:03,874 - __main__ - WARNING - No Twitter credentials. Will use mock data.
+2025-10-04 20:33:03,875 - __main__ - INFO - ======================================================================
+2025-10-04 20:33:03,875 - __main__ - INFO - Market Intelligence System - Optimized Implementation
+2025-10-04 20:33:03,875 - __main__ - INFO - ======================================================================
+2025-10-04 20:33:03,875 - __main__ - INFO - 
+[1/4] Data Collection (Sequential - API Requirement)
+2025-10-04 20:33:03,875 - __main__ - INFO - Attempting to collect real tweets (sequential)...
+2025-10-04 20:33:03,875 - __main__ - INFO - 
+[1/4] Collecting #nifty50...
+2025-10-04 20:33:03,875 - __main__ - INFO - Generating 100 mock tweets for #nifty50
+2025-10-04 20:33:06,890 - __main__ - INFO - 
+[2/4] Collecting #sensex...
+2025-10-04 20:33:06,890 - __main__ - INFO - Generating 100 mock tweets for #sensex
+2025-10-04 20:33:09,912 - __main__ - INFO - 
+[3/4] Collecting #intraday...
+2025-10-04 20:33:09,912 - __main__ - INFO - Generating 100 mock tweets for #intraday
+2025-10-04 20:33:12,926 - __main__ - INFO - 
+[4/4] Collecting #banknifty...
+2025-10-04 20:33:12,926 - __main__ - INFO - Generating 100 mock tweets for #banknifty
+2025-10-04 20:33:12,937 - __main__ - WARNING - 
+⚠️  Only collected 400 real tweets (< 50% of target)
+2025-10-04 20:33:12,937 - __main__ - INFO - Falling back to 100% mock data for consistency...
+2025-10-04 20:33:12,938 - __main__ - INFO - Generating 500 mock tweets for #nifty50
+2025-10-04 20:33:12,992 - __main__ - INFO - Generating 500 mock tweets for #sensex
+2025-10-04 20:33:13,048 - __main__ - INFO - Generating 500 mock tweets for #intraday
+2025-10-04 20:33:13,117 - __main__ - INFO - Generating 500 mock tweets for #banknifty
+2025-10-04 20:33:13,180 - __main__ - INFO - Generated 2000 mock tweets
+2025-10-04 20:33:13,180 - __main__ - INFO - 
+[2/4] Data Processing (Concurrent)
+2025-10-04 20:33:13,188 - __main__ - INFO - Deduplication: 2000 -> 2000
+2025-10-04 20:33:13,680 - __main__ - INFO - ✓ Cleaned 2000 texts using 4 workers
+2025-10-04 20:33:13,681 - __main__ - INFO - 
+[3/4] Signal Generation (Concurrent)
+2025-10-04 20:33:13,681 - __main__ - INFO - Generating signals with concurrent processing...
+2025-10-04 20:33:13,912 - __main__ - INFO - ✓ Signals generated using 4 workers
+2025-10-04 20:33:13,912 - __main__ - INFO - 
+[4/4] Storage (Memory-Efficient)
+2025-10-04 20:33:13,954 - __main__ - INFO - ✓ Saved to market_data.parquet
+2025-10-04 20:33:14,083 - __main__ - INFO - 
+✓ Pipeline completed in 10.21s
+2025-10-04 20:36:14,723 - __main__ - INFO - ✓ Tweepy initialized with automatic rate limit handling
+2025-10-04 20:36:14,723 - __main__ - INFO - ======================================================================
+2025-10-04 20:36:14,723 - __main__ - INFO - Market Intelligence System - Optimized Implementation
+2025-10-04 20:36:14,723 - __main__ - INFO - ======================================================================
+2025-10-04 20:36:14,723 - __main__ - INFO - 
+[1/4] Data Collection (Sequential - API Requirement)
+2025-10-04 20:36:14,723 - __main__ - INFO - Attempting to collect real tweets (sequential)...
+2025-10-04 20:36:14,723 - __main__ - INFO - 
+[1/4] Collecting #nifty50...
+2025-10-04 20:36:14,724 - __main__ - INFO - Scraping #nifty50...
+2025-10-04 20:36:15,138 - tweepy.client - WARNING - Rate limit exceeded. Sleeping for 900 seconds.
+2025-10-04 20:51:15,653 - tweepy.client - WARNING - Rate limit exceeded. Sleeping for 901 seconds.
+2025-10-05 13:01:51,587 - __main__ - INFO - ✓ Tweepy initialized with automatic rate limit handling
+2025-10-05 13:01:51,587 - __main__ - INFO - ======================================================================
+2025-10-05 13:01:51,587 - __main__ - INFO - Market Intelligence System - Optimized Implementation
+2025-10-05 13:01:51,587 - __main__ - INFO - ======================================================================
+2025-10-05 13:01:51,587 - __main__ - INFO - 
+[1/4] Data Collection (Sequential - API Requirement)
+2025-10-05 13:01:51,587 - __main__ - INFO - Attempting to collect real tweets (sequential)...
+2025-10-05 13:01:51,588 - __main__ - INFO - 
+[1/4] Collecting #nifty50...
+2025-10-05 13:01:51,588 - __main__ - INFO - Scraping #nifty50...
+2025-10-05 13:01:52,073 - tweepy.client - WARNING - Rate limit exceeded. Sleeping for 900 seconds.
